@@ -1,9 +1,9 @@
 def hw():
-    print("Hello, world!")
+    print("No alarms and no surprises")
 
 
 def gb():
-    print("Goodbye, world!")
+    print("For a minute there I lost myself")
 
 
 hw()
